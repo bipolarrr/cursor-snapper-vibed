@@ -1,0 +1,9 @@
+# Compiled binaries
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Claude session files
+claude --resume *.txt
+.claude/
